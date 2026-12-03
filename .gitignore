@@ -32,3 +32,10 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Advent of Code asks that puzzle inputs not be shared
+file.txt
+
+# Built binaries
+/day1
+/aoc
