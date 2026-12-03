@@ -39,3 +39,6 @@ file.txt
 # Built binaries
 /day1
 /aoc
+
+EXPERIMENTS.md
+bench.sh
