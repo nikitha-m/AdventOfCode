@@ -35,10 +35,3 @@ go.work.sum
 
 # Advent of Code asks that puzzle inputs not be shared
 file.txt
-
-# Built binaries
-/day1
-/aoc
-
-EXPERIMENTS.md
-bench.sh
